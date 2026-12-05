@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-vibe-explainer"
+version = "0.1.0"
+description = "Built with Grok Bot. Grok-powered code-rendered explainer-video generator (vertical, beat-synced)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ryan Li" }]
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.0", "numpy>=1.24", "requests>=2.28"]
+
+[project.scripts]
+vibe-explainer = "vibe_explainer.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ryan-Yai/grok-vibe-explainer"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
